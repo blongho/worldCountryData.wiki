@@ -6,7 +6,8 @@ An Android library that contains 'all' the flags of the countries of the world
 This is to be used for android projects where the developer is interested in
 getting the flag of a particular country for any reason.
 
-- A country flag is obtained as a drawable resource id.
+- A flag is obtained as a drawable resource (int).
+- A flag can be set to an ImageView using XML
 - There is possibility to get all the countries and their
     flags by invoking just two methods.
 
@@ -102,7 +103,8 @@ swedishFlag.setImageResource(R.drawable.se);
 6. Get a Country with attributes like `"id":4,"name":"Afghanistan","alpha2":"af","alpha3":"afg", flag:imageResource"`
 
 ```java
-final Country sweden = World.getCountryFrom("se|swe|sweden|752");
+final Country afghanistan = World.getCountryFrom("af|afg|afghanistan|4");
+// Log.d(TAG, afghanistan.toString()); 
 ```
 
 7. Get a list of all the countries with their identifies
@@ -111,9 +113,11 @@ final List<Country> countries = World.getAllCountries();
 // This list cannot be modified but you can get its contents
 ```
 
-Live demo (Get the full source code for the demo from [here](https://github.com/blongho/world-country-flag-demo))
+- Live demo 
 
 ![Demonstrating dynamic retrieval of country flags](https://github.com/blongho/world-country-flag-demo/blob/master/word-country-flag-demo.gif)
+
+- Get the source code for the demo from [world country flag demo](https://github.com/blongho/world-country-flag-demo)
 
 <details>
 <summary><b>Data sources for the project</b></summary>
@@ -141,8 +145,6 @@ and i will be super happy to merge your pull request.
 
 If you are particularly generous, you can
 [![](https://www.buymeacoffee.com/assets/img/custom_images/purple_img.png)](https://www.buymeacoffee.com/lKmSQRsaU)
-
-
 
 ## Contact
 Feel free to [contact me](mailto:blongho02@gmail.com) to discuss anything related to development in particular and life in general.
