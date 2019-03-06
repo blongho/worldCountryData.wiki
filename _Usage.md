@@ -1,0 +1,1 @@
+[See updated usage information](https://raw.githubusercontent.com/blongho/world-country-flags/master/README.md)
