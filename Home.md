@@ -85,7 +85,7 @@ OR
     Eg. to set the flag of Sweden, you could do
 
 ```xml
-<ImageView android:id="@+id/ImageSearch" 
+<ImageView android:id="@+id/flagImageId" 
     android:layout_width="@dimens/imageWidth"
     android:layout_height="@dimens/imageHeight"
     android:src="@drawable/se"/> <!-- Sets this image to the Swedish flag -->
@@ -99,7 +99,8 @@ final ImageView swedishFlag= (ImageView) findViewById(R.id.flagImageView);
 swedishFlag.setImageResource(R.drawable.se);
 ```
 
-6. Get a Country with like `"id":4,"name":"Afghanistan","alpha2":"af","alpha3":"afg", flag:imageResource"`
+6. Get a Country with attributes like `"id":4,"name":"Afghanistan","alpha2":"af","alpha3":"afg", flag:imageResource"`
+
 ```java
 final Country sweden = World.getCountryFrom("se|swe|sweden|752");
 ```
@@ -107,10 +108,11 @@ final Country sweden = World.getCountryFrom("se|swe|sweden|752");
 7. Get a list of all the countries with their identifies
 ```java
 final List<Country> countries = World.getAllCountries();
-// countries cannot be modified but you can get its contents
+// This list cannot be modified but you can get its contents
 ```
 
 Live demo (Get the full source code for the demo from [here](https://github.com/blongho/world-country-flag-demo))
+
 ![Demonstrating dynamic retrieval of country flags](https://github.com/blongho/world-country-flag-demo/blob/master/word-country-flag-demo.gif)
 
 <details>
@@ -130,13 +132,17 @@ These were copied using into the assets directory
 Some guys from Egypt made some awesome [App icon generator](https://appicon.co/#image-sets)
 which generates android drawables as well as iOS images(if you want) in different dimensions.
 It is super fast and can do batch processing of images.
-
 </details>
 
 ## Contribution guidelines
 Please feel free to add more flags or modify any thing that would make this libray more useful.
 Follow [First contributions instructions](https://github.com/blongho/first-contributions/blob/master/README.md)
 and i will be super happy to merge your pull request.
+
+If you are particularly generous, you can
+[![](https://www.buymeacoffee.com/assets/img/custom_images/purple_img.png)](https://www.buymeacoffee.com/lKmSQRsaU)
+
+
 
 ## Contact
 Feel free to [contact me](mailto:blongho02@gmail.com) to discuss anything related to development in particular and life in general.
