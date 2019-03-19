@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/blongho/world-country-data/master/doc/index.html
+https://github.com/blongho/world-country-data/tree/master/doc
