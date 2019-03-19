@@ -1,1 +1,1 @@
-https://github.com/blongho/world-country-data/tree/master/doc
+[documentation](https://github.com/blongho/world-country-data/tree/master/doc)
