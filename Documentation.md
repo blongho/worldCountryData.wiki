@@ -1,1 +1,1 @@
-https://blongho.github.io/android/
+[Read the javadoc here](https://blongho.github.io/android/)
