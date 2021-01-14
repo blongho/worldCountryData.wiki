@@ -4,9 +4,9 @@ Welcome to the world-country-flags wiki!
 
 ## Type of contribution
 You can contribute to the maintenance of this library in varies ways
-1. Suggest features
-2. Add or modify features
-3. Support financially 
+1. [Suggest features](https://github.com/blongho/worldCountryData/wiki#suggesting-features)
+2. [Add or modify features](https://github.com/blongho/worldCountryData/wiki#add-or-modify-features)
+3. [Support financially](https://github.com/blongho/worldCountryData/wiki#financial-support) 
 
 ### Suggesting features
 [Create a new issue at the project's GitHub repository](https://github.com/blongho/worldCountryData/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=)
